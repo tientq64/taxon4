@@ -8,6 +8,12 @@ Các từ viết tắt:
 
 --------------------------------------------------------------------------------
 
+### 3.12.1 - 2026-11-18
+
+-	Cập nhật/thêm dữ liệu cho các ĐVPL Gobiiformes, Linyphiidae, Pycnogonida và Salticidae.
+-	Sửa userscript trên trang iNaturalist Taxon, hook sẽ gọi lại hàm `setupInaturalistTaxon` mỗi khi URL thay đổi, vì trang dùng SPA.
+-	Cập nhật CSS hiển thị các tên ĐVPL trên trang iNaturalist Taxon.
+
 ### 3.12.0 - 2026-07-25
 
 -   Cải thiện màn hình loading, dùng thanh tiến trình thay cho spinner.

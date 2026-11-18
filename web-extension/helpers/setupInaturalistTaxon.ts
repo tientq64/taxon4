@@ -1,15 +1,23 @@
 import { ext } from '../store/ext'
 import { $ } from '../utils/jquery'
+import { wait } from '../utils/wait'
 import { setupInaturalist } from './setupInaturalist'
 
+let removeOtherCommonNamesTimeoutId = 0
+let isFirstRun = true
+
 /** Hàm được gọi khi truy cập trang chi tiết về đơn vị phân loại xác định của iNaturalist. */
-export function setupInaturalistTaxon(): void {
+export async function setupInaturalistTaxon(): Promise<void> {
+	clearTimeout(removeOtherCommonNamesTimeoutId)
+
 	const isContinue = setupInaturalist()
 	if (!isContinue) return
 
 	const { sites } = ext
 
 	if (!sites.inaturalistTaxon) return
+
+	if (!isFirstRun) await wait(1000)
 
 	$('#main-tabs > li:not(.active) > a[href="#taxonomy-tab"]').get(0)?.click()
 
@@ -22,17 +30,21 @@ export function setupInaturalistTaxon(): void {
 	const removeOtherCommonNames = (countdown: number): void => {
 		if (countdown === 0) return
 
-		const $el = $('.TaxonomyTab .row:nth-child(2) .col-xs-8')
+		const $el = $('.TaxonomyTab .tab-main > .table')
 		if ($el.length === 0) return
 
 		// Dò xem danh sách tên thông thường đã xuất hiện chưa. Nếu chưa thì đợi 100ms rồi thực hiện lại.
 		const $tds = $el.find<HTMLTableCellElement>('tr > td:first-child')
 		if ($tds.length === 0) {
-			window.setTimeout(removeOtherCommonNames, 100, countdown - 1)
+			removeOtherCommonNamesTimeoutId = window.setTimeout(() => {
+				removeOtherCommonNames(countdown - 1)
+			}, 100)
 			return
 		}
 
-		let count: number = $tds.length
+		$el.find<HTMLTableCellElement>('tr > th:first-child').text('Ngôn ngữ')
+
+		let count = $tds.length
 		for (const td of $tds) {
 			if (td.textContent === 'English' || td.textContent === 'Vietnamese') continue
 			td.parentElement!.hidden = true
@@ -52,4 +64,6 @@ export function setupInaturalistTaxon(): void {
 	$('.TaxonomicBranch a.comname').replaceWith((_, innerHtml) => {
 		return `<span class="comname">${innerHtml}</span>`
 	})
+
+	isFirstRun = false
 }

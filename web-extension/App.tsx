@@ -1,4 +1,4 @@
-import { useEventListener } from 'ahooks'
+import { useAsyncEffect, useEventListener } from 'ahooks'
 import { reject, some } from 'lodash-es'
 import { ReactNode, useEffect, useRef, useState } from 'react'
 import { findRankBySimilarName, findRankByTaxonName, Rank, RanksMap } from '../src/constants/ranks'
@@ -35,6 +35,7 @@ import { taxaToLinesTextOrText } from './helpers/taxaToLinesTextOrText'
 import { uploadToImgbb } from './helpers/uploadToImgbb'
 import { uploadToImgur } from './helpers/uploadToImgur'
 import { uploadToImgurFromClipboard } from './helpers/uploadToImgurFromClipboard'
+import { useUrlChange } from './hooks/useUrlChange'
 import { ext, initialComboKeys, SiteName, useExt } from './store/ext'
 import { checkEmptyTextNode } from './utils/checkEmptyTextNode'
 import { copyText } from './utils/clipboard'
@@ -59,6 +60,7 @@ let preventContextMenuCombo: string = ''
 export function App(): ReactNode {
 	const { sites, comboKeys, mouseDownSel, gitHubUploadImageUrl } = useExt()
 
+	const changedUrl = useUrlChange()
 	const [genderPhotos, setGenderPhotos] = useState<string[][]>([
 		['', ''],
 		['', '']
@@ -1144,7 +1146,7 @@ export function App(): ReactNode {
 
 	useEffect(setupWikipedia, [sites.wikipedia])
 	useEffect(setupInaturalistSearch, [sites.inaturalistSearch])
-	useEffect(setupInaturalistTaxon, [sites.inaturalistTaxon])
+	useAsyncEffect(setupInaturalistTaxon, [sites.inaturalistTaxon, changedUrl])
 	useEffect(setupRepfocus, [sites.repfocus])
 	useEffect(setupHerplist, [sites.herplist])
 	useEffect(setupInfluentialPoints, [sites.influentialpoints])

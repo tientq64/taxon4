@@ -1,19 +1,14 @@
-import { useEffect, useState } from 'react'
+import { useEventListener } from 'ahooks'
+import { useState } from 'react'
 
 /** Trả về URL mới mỗi khi URL trang thay đổi. Sử dụng sự kiện `urlchange` của userscript. */
 export function useUrlChange(): string {
-	const [changedUrl, setChangedUrl] = useState(location.href)
+	const [changedUrl, setChangedUrl] = useState(() => location.href)
 
 	const handleUrlChange = (event: UrlChangeEvent): void => {
 		setChangedUrl(event.url)
 	}
-
-	useEffect(() => {
-		window.addEventListener('urlchange', handleUrlChange)
-		return () => {
-			window.removeEventListener('urlchange', handleUrlChange)
-		}
-	}, [])
+	useEventListener('urlchange', handleUrlChange)
 
 	return changedUrl
 }

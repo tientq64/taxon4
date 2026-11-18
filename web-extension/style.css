@@ -221,12 +221,12 @@
 		font-size: 14px;
 	}
 
-	.TaxonomyTab .row:nth-child(2) .col-xs-8 {
+	.TaxonomyTab .tab-main > .table {
 		position: fixed;
-		top: 132px;
+		top: 130px;
 		left: 0;
-		width: 360px;
-		height: calc(100% - 132px);
+		width: 348px;
+		background: #18181b;
 		overflow: auto;
 		z-index: 10;
 
@@ -234,7 +234,7 @@
 			display: none;
 		}
 
-		& th {
+		th {
 			border-bottom-width: 1px;
 		}
 	}
@@ -261,7 +261,7 @@
 
 	body > center > table > tbody > tr > td > table {
 		@apply bg-zinc-800;
-		& + center + font > center > table td {
+		+ center + font > center > table td {
 			@apply bg-zinc-800;
 		}
 	}
