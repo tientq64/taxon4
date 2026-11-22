@@ -79,6 +79,7 @@ export const dataPartNames = [
 	'Piciformes',
 	'Plantae',
 	'Platyzoa',
+	'Polyphaga',
 	'Porifera',
 	'Protista',
 	'Pycnogonida',

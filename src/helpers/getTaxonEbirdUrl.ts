@@ -1,3 +1,5 @@
+import { gmXmlHttpRequest } from '../../web-extension/helpers/gmXmlHttpRequest'
+
 export interface EbirdSearchResultItem {
 	code: string
 	name: string
@@ -14,8 +16,8 @@ const apiBaseUrl: string = 'https://api.ebird.org/v2/ref/taxon/find'
 export async function getTaxonEbirdUrl(q: string): Promise<string | undefined> {
 	const apiUrl: string = `${apiBaseUrl}?cat=species&key=jfekjedvescr&q=${q}`
 
-	const res: Response = await fetch(apiUrl)
-	const items: EbirdSearchResultItem[] = await res.json()
+	const res = await gmXmlHttpRequest(apiUrl)
+	const items = res.response as EbirdSearchResultItem[]
 
 	const taxonName: string = decodeURIComponent(q).toLowerCase()
 	let foundItem: EbirdSearchResultItem | undefined = items.find((item) => {

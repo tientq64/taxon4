@@ -8,6 +8,10 @@ Các từ viết tắt:
 
 --------------------------------------------------------------------------------
 
+### 3.12.1 - 2026-11-22
+
+-   Dev: Thêm hàm `gmXmlHttpRequest` để userscript có thể fetch mà không bị lỗi CORS. Điều này cũng sửa lỗi CORS khi điều hướng đến trang Ebird.
+
 ### 3.12.1 - 2026-11-18
 
 -	Cập nhật/thêm dữ liệu cho các ĐVPL Gobiiformes, Linyphiidae, Pycnogonida và Salticidae.

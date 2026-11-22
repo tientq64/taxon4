@@ -15,12 +15,14 @@
 // @exclude      https://chatgpt.com/*
 // @require      {scriptURL}
 // @resource     css {styleURL}
+// @connect      api.ebird.org
 // @grant        GM_getResourceText
 // @grant        GM_addStyle
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_deleteValue
 // @grant        GM_openInTab
+// @grant        GM_xmlhttpRequest
 // @grant        window.close
 // @grant        window.onurlchange
 // @noframes
