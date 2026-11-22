@@ -8,7 +8,7 @@ Các từ viết tắt:
 
 --------------------------------------------------------------------------------
 
-### 3.12.1 - 2026-11-22
+### 3.12.2 - 2026-11-22
 
 -   Dev: Thêm hàm `gmXmlHttpRequest` để userscript có thể fetch mà không bị lỗi CORS. Điều này cũng sửa lỗi CORS khi điều hướng đến trang Ebird.
 
