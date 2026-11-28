@@ -4,13 +4,13 @@
 																																							castanea - Velvet asity / Đuôi cụt nhung | +211872911 ; breeding ; +211872901 ; non-breeding / +211872941
 																																							schlegeli - Schlegel's asity / Đuôi cụt Schlegel | +192482061 / +192482031
 																																Neodrepanis
-																																							coruscans - Common sunbird-asity / Đuôi cụt hút mật | +211873971 ; breeding ; +211873831 ; non-breeding / +211873951
+																																							coruscans - Common sunbird-asity / Đuôi cụt hút mật | +211873971#0,0,0,8 ; breeding ; +211873831 ; non-breeding / +211873951#0,8,0,0
 																																							hypoxantha - Yellow-bellied sunbird-asity / Đuôi cụt hút mật bụng vàng | +192483301 / +192483271
 																											Eurylaimidae - / Mỏ rộng
 																																Cymbirhynchus
-																																							macrorhynchos - Black-and-red broadbill / Mỏ rộng đen đỏ | +221917761
-																																								macrorhynchos
+																																							macrorhynchos - Black-and-red broadbill / Mỏ rộng đen đỏ | +221917761#0,8,0,0
 																																								affinis
+																																								macrorhynchos
 																																								malaccensis
 																																								siamensis
 																																Psarisomus
@@ -65,7 +65,7 @@
 																																								caudacuta
 																																								viridis
 																																								siberu
-																																							hosii - Hose's broadbill / Mỏ rộng Hose | -kGuS6zr
+																																							hosii - Hose's broadbill / Mỏ rộng Hose | +610553309#0,4 / ?
 																																							whiteheadi - Whitehead's broadbill / Mỏ rộng Whitehead | +237706941 / +237706991
 																											Sapayoidae
 																																Sapayoa
@@ -76,12 +76,21 @@
 																																							erythrogaster - Philippine pitta / Đuôi cụt bụng đỏ | +273376731
 																																							dohertyi - Sula pitta / Đuôi cụt Sula | +273376941
 																																							celebensis - Sulawesi pitta | +273376881
-																																							palliceps - Siau pitta | +273376831
-																																							caeruleitorques - Sangihe pitta | +273376761
+																																								caeruleitorques - Sangihe pitta | +460230281
+																																								celebensis - Sulawesi pitta | +608720459
+																																								palliceps - Siau pitta | +273376831
 																																							rubrinucha - South Moluccan pitta | +273377101
 																																							rufiventris - North Moluccan pitta | +273377001
-																																							meeki - Louisiade pitta
-																																							novaehibernicae - Bismarck pitta | -gn9uyrn
+																																								bernsteini
+																																								cyanonota
+																																								obiensis
+																																								rufiventris
+																																							meeki - Louisiade pitta | +609969972
+																																							novaehibernicae - Bismarck pitta | +608720904
+																																								novaehibernicae
+																																								extima
+																																								splendida
+																																								gazellae
 																																							macklotii - Papuan pitta | +263751371 / +263751431
 																																								habenichti
 																																								finschii

@@ -836,6 +836,12 @@ photoLabels:
     pupa:
         en: Pupa
         vi: Nhộng
+    breeding:
+        en: Breeding
+        vi: Mùa sinh sản
+    non-breeding:
+        en: Non-breeding
+        vi: Ngoài mùa sinh sản
     tree:
         en: Tree
         vi: Cây

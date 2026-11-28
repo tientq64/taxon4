@@ -1,11 +1,12 @@
 import { gmXmlHttpRequest } from '../../web-extension/helpers/gmXmlHttpRequest'
+import { checkIsLocalHost } from './checkIsLocalHost'
 
 export interface EbirdSearchResultItem {
 	code: string
 	name: string
 }
 
-const apiBaseUrl: string = 'https://api.ebird.org/v2/ref/taxon/find'
+const apiBaseUrl = 'https://api.ebird.org/v2/ref/taxon/find'
 
 /**
  * Tìm và trả về Ebird URL của đơn vị phân loại.
@@ -14,12 +15,18 @@ const apiBaseUrl: string = 'https://api.ebird.org/v2/ref/taxon/find'
  * @returns Ebird URL nếu tìm thấy, còn không trả về chuỗi trống.
  */
 export async function getTaxonEbirdUrl(q: string): Promise<string | undefined> {
-	const apiUrl: string = `${apiBaseUrl}?cat=species&key=jfekjedvescr&q=${q}`
+	const apiUrl = `${apiBaseUrl}?cat=species&key=jfekjedvescr&q=${q}`
 
-	const res = await gmXmlHttpRequest(apiUrl)
-	const items = res.response as EbirdSearchResultItem[]
+	let items: EbirdSearchResultItem[]
+	if (checkIsLocalHost()) {
+		const res = await fetch(apiUrl)
+		items = await res.json()
+	} else {
+		const res = await gmXmlHttpRequest(apiUrl)
+		items = res.response as EbirdSearchResultItem[]
+	}
 
-	const taxonName: string = decodeURIComponent(q).toLowerCase()
+	const taxonName = decodeURIComponent(q).toLowerCase()
 	let foundItem: EbirdSearchResultItem | undefined = items.find((item) => {
 		return item.name.toLowerCase().includes(taxonName)
 	})
