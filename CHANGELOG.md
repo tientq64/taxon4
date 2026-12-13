@@ -8,6 +8,12 @@ Các từ viết tắt:
 
 --------------------------------------------------------------------------------
 
+### 3.12.4 - 2026-12-14
+
+-   Khi mở URL Herplist trên trang xem sẽ chuyển đến trang clone Herplist trên Netify.
+-   Thêm nhiều ảnh các loài.
+-   Dev: Tắt Copilot.
+
 ### 3.12.2 - 2026-11-22
 
 -   Dev: Thêm hàm `gmXmlHttpRequest` để userscript có thể fetch mà không bị lỗi CORS. Điều này cũng sửa lỗi CORS khi điều hướng đến trang Ebird.

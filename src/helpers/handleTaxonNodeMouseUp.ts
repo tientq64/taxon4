@@ -32,7 +32,7 @@ export async function handleTaxonNodeMouseUp(
 							break
 
 						case 'KeyH':
-							url = `https://herplist.org/#:~:text=${q}`
+							url = `https://unrivaled-sunburst-5b8320.netlify.app/#:~:text=${q}`
 							break
 
 						case 'KeyR':

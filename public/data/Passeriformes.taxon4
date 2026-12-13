@@ -242,7 +242,8 @@
 																																							cassini - Cassin's flycatcher | +253287201
 																																							olivascens - Olivaceous flycatcher | +387765041
 																																							lendu - Chapin's flycatcher | +257615001
-																																							itombwensis - Itombwe flycatcher
+																																								itombwensis - Itombwe flycatcher
+																																								lendu
 																																							adusta - African dusky flycatcher / Đớp ruồi nâu sẫm châu Phi | +226737141
 																																							epulata - Little grey flycatcher | +387746011
 																																							sethsmithi - Yellow-footed flycatcher | +257629071
@@ -258,6 +259,60 @@
 																																							monileger - White-gorgeted flycatcher / Đớp ruồi họng trắng | +187564281
 																																							solitaris - Rufous-browed flycatcher / Đớp ruồi mày hung | +224940561
 																																Cyornis
+																																							unicolor - Pale blue flycatcher / Đớp ruồi xanh nhạt | +171225481 / +171225491#20
+																																							glaucicomans - Chinese blue flycatcher | +181341641 / +181341651
+																																							rubeculoides - Blue-throated blue flycatcher / Đớp ruồi cằm xanh | +151145481 / +151145441
+																																							hainanus - Hainan blue flycatcher / Đớp ruồi Hải Nam | +625078386 / +625078390
+																																							superbus - Bornean blue flycatcher | +608802330 / +239019801#10
+																																							turcosus - Malayan blue flycatcher / Đớp ruồi lam Malaysia | +224940671#6 / +224940741
+																																							lemprieri - Palawan blue flycatcher | +546094031 / +546094051
+																																							caerulatus - Sunda blue flycatcher | @53587783058_eb99649dc9#8,20,4,0 / @53588104115_884326cabb#8,16,4,4
+																																							herioti - Blue-breasted blue flycatcher | +396492521 / ?
+																																							camarinensis - Rufous-breasted blue flycatcher | +661935686#0,8,0,0 / ?
+																																							ruficauda - Philippine jungle flycatcher | +622478315#0,4,4
+																																								ruficauda
+																																								zamboanga
+																																								montanus
+																																								samarensis
+																																							ocularis - Sulu jungle flycatcher
+																																							ruficrissa - Crocker jungle flycatcher | +622477964
+																																							pallidipes - White-bellied blue flycatcher | +151139151 / +151139191
+																																							brunneatus - Brown-chested jungle flycatcher / Đớp ruồi rừng rậm ngực nâu | +158862801#0,2,8,10
+																																							nicobaricus - Nicobar jungle flycatcher | +650142548
+																																							umbratilis - Grey-chested jungle flycatcher / Đớp ruồi rừng rậm ngực xám | +224943971#0,8,4,0
+																																							magnirostris - Large blue flycatcher / Đớp ruồi lam lớn | +187564371 / +239080821
+																																							tickelliae - Tickell's blue flycatcher / Đớp ruồi họng vàng | +133939841#0,10,2,0
+																																								jerdoni
+																																								tickelliae
+																																							sumatrensis - Indochinese blue flycatcher | +239019941#4,6,6,4 / +239019901#0,0,8,8
+																																							whitei - Hill blue flycatcher | +347965651#4 / +187564421
+																																							rufigastra - Mangrove blue flycatcher / Đớp ruồi lam rừng ngập mặn
+																																								rufigastra | +224942121 / +224942111
+																																								longipennis
+																																								rhizophorae
+																																								karimatensis
+																																								blythi
+																																								marinduquensis
+																																								mindorensis
+																																								philippinensis | +224943361 / +224943351
+																																							omissus - Sulawesi blue flycatcher | +485872271 / +275464391
+																																								omissus
+																																								omississimus
+																																								peromissus
+																																								djampeanus
+																																							kalaoensis - Kalao blue flycatcher | +608808656 / +608808483
+																																							banyumas - Javan blue flycatcher / Đớp ruồi đồi | +347968411 / +347968451
+																																							montanus - Dayak blue flycatcher | +608802502 / +608802500
+																																							kadayangensis - Meratus blue flycatcher | +488318511 / +488318521
+																																							poliogenys - Pale-chinned flycatcher | +300244241#2,6
+																																								poliogenys
+																																								cachariensis
+																																								laurentei
+																																								vernayi
+																																							olivaceus - Fulvous-chested jungle flycatcher / Đớp ruồi rừng rậm ngực hung | @53320292510_93fcd3be3b#10,4,4,20
+																																							pelingensis - Banggai jungle flycatcher | +275464641#4,8,12
+																																							colonus - Sula jungle flycatcher | +608830674
+																																							ruckii - Rück's blue flycatcher
 																																Niltava
 																																							davidi - Fujian niltava / Đớp ruồi cằm đen | +181341731 / +181341681
 																																							sundara - Rufous-bellied niltava | +207766861 / +171225611
@@ -382,12 +437,12 @@
 																																								stellatus
 																																								fuscus
 																																Brachypteryx
-																																							hyperythra - Rusty-bellied shortwing | =11asW
+																																							hyperythra - Rusty-bellied shortwing | +608831571
 																																							leucophris - Lesser shortwing / Hoét đuôi cụt mày trắng | +171225751 / +171225791
 																																							montana - White-browed shortwing / Hoét đuôi cụt xanh | =11bkz / +157495351
 																																							cruralis - Himalayan shortwing | +157495301 / +157495271
-																																							sinensis - Chinese shortwing
-																																							goodfellowi - Taiwan shortwing | ? / +157495321
+																																							sinensis - Chinese shortwing | +608833879
+																																							goodfellowi - Taiwan shortwing | +157495321
 																																Vauriella
 																																							gularis - Eyebrowed jungle flycatcher | +239020621
 																																							albigularis - White-throated jungle flycatcher | =11cWT
@@ -721,7 +776,7 @@
 																																							xanthoprymna - Kurdish wheatear | +139474931 / +171657301
 																																							chrysopygia - Red-tailed wheatear | +171654811
 																												_
-																																Alethe \bird
+																																Alethe \genus
 																																							diademata - White-tailed alethe | +387774191
 																																							castanea - Fire-crested alethe | +229766681
 																																Namibornis
@@ -779,7 +834,7 @@
 																																								nesiotes
 																																								pachyramphus
 																																								rotumae
-																																								tabuensis | +396363231
+																																								tabuensis | +396363181
 																																								tenebrosus
 																																								tucopiae
 																																								tutuilae
@@ -792,38 +847,196 @@
 																																								hulliana - Lord Howe starling | /e6/Aplonis_fuscus_hullianus.jpg ; illustration
 																																							corvina* - Kosrae starling | /72/Aplonis_corvina.jpg ; illustration
 																																							mavornata* - Mauke starling
-																																Mino \bird\chim
-																																Basilornis
+																																Mino \bird\chim - Papuan mynas
+																																							anais - Golden myna / Sáo vàng kim | @54888632704_f2d0bc607f
+																																							dumontii - Yellow-faced myna / Sáo mặt vàng | @49867768761_aae37fdcd0#16,18,0,10
+																																							kreffti - Long-tailed myna / Sáo đuôi dài | +266635551#4,8,4,2
+																																Basilornis - Helmeted mynas
+																																							celebensis - Sulawesi myna / Sáo Sulawesi | @53858109126_bf744f9383#4,16,4,4
+																																							corythaix - Long-crested myna / Sáo mào dài | +615955294#0,4
+																																							galeatus - Helmeted myna / Sáo đội mũ | +275462071#2,8,6
 																																Sarcops
-																																Streptocitta
+																																							calvus - Coleto | +396367651#0,8,0,0
+																																								calvus
+																																								melanonotus
+																																								lowii
+																																Streptocitta - White-breasted mynas
+																																							albertinae - Bare-eyed myna | /d3/Streptocitta_albertinae_-_James_Eaton_-_583509473.jpeg#12,34,24,2
+																																							albicollis - White-necked myna / Sáo cổ trắng | @5444/9514838245_e7fea9ca41#2,0,0,18
 																																Enodes
+																																							erythrophris - Fiery-browed starling / Sáo trán lửa | @53915909816_45fba8c0ae#0,6,14,18
 																																Scissirostrum
+																																							dubium - Grosbeak starling | @8380/8668859440_9a550c83dd#16,12,4,8
 																																Ampeliceps
-																																Gracula - / Yểng
+																																							coronatus - Golden-crested myna / Sáo đầu vàng | +171485451 / +171485471
+																																Gracula - Hill mynas / Yểng
+																																							ptilogenys - Sri Lanka hill myna | ::14419875e#4,12,4,8
+																																							religiosa - Common hill myna / Yểng | +156750301
+																																								peninsularis
+																																								intermedia
+																																								andamanensis
+																																								religiosa
+																																								batuensis
+																																								palawanensis
+																																								miotera
+																																								robusta
+																																								enganensis
+																																							indica - Southern hill myna | +156750471#0,4
+																																							venerata - Tenggara hill myna | +488027271
 																																Acridotheres
-																																Spodiopsar
-																																Gracupica
-																																Sturnus
+																																							albocinctus - Collared myna | +181024481
+																																							burmannicus - Burmese myna / Sáo ngực đỏ | +485867571
+																																							cinereus - Pale-bellied myna | +301294351
+																																							cristatellus - Crested myna / Sáo mỏ ngà | +144184611
+																																								cristatellus
+																																								brevipennis
+																																								formosanus
+																																							fuscus - Jungle myna | +126402031
+																																								fuscus
+																																								fumidus
+																																								mahrattensis
+																																								torquatus
+																																							ginginianus - Bank myna | +156750621
+																																							grandis - Great myna / Sáo mỏ vàng | +187563981#0,8,0,0
+																																							javanicus - Javan myna / Sáo Java | +158683951
+																																							leucocephalus - Vinous-breasted myna | +140331531#4,6,2
+																																							melanopterus - Black-winged myna | +275462681#6,12,8,4
+																																								melanopterus
+																																								tricolor
+																																								tertius
+																																							tristis - Common myna / Sáo nâu | +97324171
+																																								melanosternus - Sri Lankan common myna
+																																								tristis - Indian myna
+																																Spodiopsar - East Asian starlings
+																																							sericeus - Red-billed starling / Sáo đá mỏ đỏ | +158483331 / +158483291#6,10,8,4
+																																							cineraceus - White-cheeked starling / Sáo đá má trắng | +157495131
+																																Gracupica - Asian pied starlings / Sáo sậu
+																																							nigricollis - Black-collared starling / Cà cưỡng | +158657451
+																																							contra - Indian pied myna / Sáo khoang châu Á | +485703411
+																																								contra
+																																								superciliaris
+																																							floweri - Siamese pied myna | +485728441
+																																							jalla - Javan pied myna | +485729001
 																																Sturnornis
+																																							albofrontatus - White-faced starling | +252004401#0,12,4,0
 																																Leucopsar
+																																							rothschildi - Bali starling | +275462541
 																																Goodfellowia
+																																							miranda - Apo myna | +396366681
 																																Pastor \bird
+																																							roseus - Rosy starling / Sáo hồng | +133936271#0,8,0,0 ; breeding ; +133936301 ; non-breeding
 																																Sturnus
+																																							vulgaris - Common starling / Sáo đá xanh | +303928891 ; breeding ; +303929131 ; non-breeding
+																																								caucasicus
+																																								faroensis - Faroe starling
+																																								granti - Azores starling
+																																								humii - Himalayan starling
+																																								minor - Pakistani starling
+																																								nobilior
+																																								poltaratskyi - Siberian common starling
+																																								porphyronotus - Kazakh starling
+																																								purpurascens
+																																								tauricus - Black Sea starling
+																																								vulgaris - European common starling
+																																								zetlandicus - Shetland Islands starling
+																																							unicolor - Spotless starling | +256762911#2,6,4 ; breeding ; +54809301#12,12,8,8 ; non-breeding
 																																Creatophora
+																																							cinerea - Wattled starling | +219650081 ; breeding / ? / +219649991
 																																Notopholia
+																																							corusca - Black-bellied starling | +219900381#0,4
 																																Hylopsar
+																																							purpureiceps - Purple-headed starling | +257200221
+																																							cupreocauda - Copper-tailed starling | +388987061#8,10,4,6
 																																Lamprotornis
+																																							nitens - Cape starling / Sáo ngũ sắc Cape | +218097781
+																																								culminator
+																																								nitens
+																																								phoenicopterus
+																																							chalybaeus - Greater blue-eared starling | +218181221
+																																								chalybaeus
+																																								cyaniventris
+																																								nordmanni
+																																								scyobius
+																																							chloropterus - Lesser blue-eared starling | +224425541#10
+																																								chloropterus
+																																								elisabeth - Miombo blue-eared starling
+																																							chalcurus - Bronze-tailed starling | +257528861
+																																							splendidus - Splendid starling | +240864961
+																																							ornatus - Principe starling | +394722131
+																																							iris - Emerald starling | +639548881
+																																							purpureus - Purple starling | +257525501
+																																							purpuroptera - Rüppell's starling | +247076511#10,10,0,0
+																																							caudatus - Long-tailed glossy starling | +387742751
+																																							regius - Golden-breasted starling | +247079711
+																																								magnificus
+																																								regius
+																																							mevesii - Meves's starling | +218885271
+																																								benguelensis
+																																								mevesii
+																																								violacior
+																																							australis - Burchell's starling | +221558481
+																																							acuticaudus - Sharp-tailed starling | +231667721
+																																							superbus - Superb starling | +247082291
+																																							hildebrandti - Hildebrandt's starling | +257201601
+																																							shelleyi - Shelley's starling | +247073351
+																																							pulcher - Chestnut-bellied starling | +247084601#6,0,6,12
+																																							unicolor - Ashy starling | +257206531
+																																							bicolor - Pied starling | +219367381
+																																							fischeri - Fischer's starling | +247094641
+																																							albicapillus - White-crowned starling | +247088471#4
 																																Hartlaubius
+																																							auratus - Madagascar starling / Sáo Madagascar | +211879091#6,4,6,14
 																																Cinnyricinclus
+																																							leucogaster - Violet-backed starling | +219609271 / +219609461
+																																								leucogaster
+																																								arabicus
+																																								verreauxi
 																																Onychognathus
-																																Poeoptera
+																																							morio - Red-winged starling / Sáo cánh đỏ | +219399581 / +219399671
+																																								morio - Southern red-winged starling
+																																								rueppellii - Northern red-winged starling
+																																							tenuirostris - Slender-billed starling | +240598171#8,8,0,0 / +240598231
+																																								tenuirostris
+																																								theresae
+																																							fulgidus - Chestnut-winged starling / Sáo cánh hung | +257036241#2,10,0,0 / +257036231#0,6,0,2
+																																							walleri - Waller's starling | +240579731
+																																							blythii - Somali starling / Sáo Somali | +247047951 / +247047921
+																																							frater - Socotra starling | +261375301#4,10,0,0
+																																							tristramii - Tristram's starling | +140331141 / +140331111
+																																							nabouroup - Pale-winged starling | +219394251
+																																							salvadorii - Bristle-crowned starling | +247043971#6,14,0,0 / +247044001#0,8,0,0
+																																							albirostris - White-billed starling / Sáo mỏ trắng | +247029131 / +247029091
+																																							neumanni - Neumann's starling | /4e/Onychognathus_neumanni.jpg#12,0,8
+																																								neumanni
+																																								modicus
+																																Poeoptera - Poeoptera starlings
+																																							kenricki - Kenrick's starling / Sáo Kenrick | +257198431 / +257198411
+																																								kenricki
+																																								bensoni
+																																							lugubris - Narrow-tailed starling | +257195481#6,6,0 / ?
+																																							stuhlmanni - Stuhlmann's starling | +333413581
 																																Pholia
+																																							sharpii - Sharpe's starling | +240858041#4 / ?
 																																Arizelopsar
+																																							femoralis - Abbott's starling | +257194111
 																																Saroglossa
+																																							spilopterus - Spot-winged starling / Sáo cánh đốm | +207772311 / +171485551
 																																Grafisia
+																																							torquata - White-collared starling / Sáo vòng cổ trắng | +395663231 / +395663281
 																																Speculipastor
+																																							bicolor - Magpie starling | +247070611 / +247070651
 																																Neocichla
+																																							gutturalis - Babbling starling | +255200451#6,8,2,4
 																																Rhabdornis
+																																							mystacalis - Stripe-headed rhabdornis | +396200001 / +396200051
+																																								minor
+																																								mystacalis
+																																							grandis - Grand rhabdornis | +396202061
+																																							inornatus - Stripe-breasted rhabdornis | +396204301#2,5,0
+																																								alaris
+																																								inornatus
+																																								leytensis
+																																							rabori - Visayan rhabdornis | +396356301
 																																Fregilupus*
 																																							varius - Hoopoe starling / Sáo Réunion | =ZzE ; illustration
 																																Necropsar*

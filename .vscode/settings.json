@@ -88,12 +88,12 @@
 	"github.copilot.enable": {
 		"*": false,
 		"plaintext": false,
-		"markdown": true,
+		// "markdown": true,
 		"scminput": false,
 		"taxon4": false,
-		"typescriptreact": true,
-		"typescript": true,
-		"yaml": true
+		// "typescriptreact": true,
+		// "typescript": true,
+		// "yaml": true
 	},
 	"material-icon-theme.folders.associations": {
 		"web-extension": "middleware",

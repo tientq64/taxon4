@@ -42,7 +42,7 @@ export async function switchToPage(pageName: SiteName, ...args: unknown[]): Prom
 			break
 
 		case SiteName.Herplist:
-			url = `https://herplist.org/#:~:text=${q}`
+			url = `https://unrivaled-sunburst-5b8320.netlify.app/#:~:text=${q}`
 			break
 
 		case SiteName.Repfocus:

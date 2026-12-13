@@ -90,8 +90,11 @@ export function App(): ReactNode {
 		}
 		//
 		else if (target) {
-			if (sites.inaturalistTaxon && target.matches('.modal-link')) {
-				target = target.parentElement!.nextElementSibling as HTMLElement
+			if (sites.inaturalistTaxon) {
+				// Giúp bấm copy ảnh mà không cần bấm vào xem ảnh.
+				if (target.matches('[class^="modal-btn--"]')) {
+					target = target.parentElement!.nextElementSibling as HTMLElement
+				}
 			}
 
 			const $target = $(target)
@@ -908,10 +911,7 @@ export function App(): ReactNode {
 					break
 
 				case 'k+l':
-					el = document.querySelector<HTMLElement>('.gn-signin > a')
-					if (el !== null) {
-						el.click()
-					}
+					$('.gn-signin')[0]?.click()
 					break
 
 				case 'n':
